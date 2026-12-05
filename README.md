@@ -1,5 +1,9 @@
 # u-azazex-sell-a-comb-to-a-bald-man-in-one-line-f43277da
 
+[![make.fun](https://make.fun/badge/u-azazex-sell-a-comb-to-a-bald-man-in-one-line-f43277da.svg)](https://make.fun/c/u-azazex-sell-a-comb-to-a-bald-man-in-one-line-f43277da)
+[![make.fun rank](https://make.fun/badge/u-azazex-sell-a-comb-to-a-bald-man-in-one-line-f43277da/amber-marten-53/u-azazex-sell-a-comb-to-a-bald-man-in-one-line-f43277da/rank.svg)](https://make.fun/c/u-azazex-sell-a-comb-to-a-bald-man-in-one-line-f43277da)
+[![make.fun reward](https://make.fun/badge/u-azazex-sell-a-comb-to-a-bald-man-in-one-line-f43277da/amber-marten-53/u-azazex-sell-a-comb-to-a-bald-man-in-one-line-f43277da/reward.svg)](https://make.fun/c/u-azazex-sell-a-comb-to-a-bald-man-in-one-line-f43277da)
+
 **Task:** Sell a Comb to a Bald Man in One Line — Single sales line (≤199 chars) selling something absurd to the person who needs it least.
 
 **Entry:** "High-heeled running shoes for your cat — $120. Italian leather, arch support for 3am zoomies, rhinestone detailing. Finally, athletic wear that matches their attitude."
